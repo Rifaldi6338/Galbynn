@@ -83,7 +83,7 @@ APK resmi tersedia di halaman **[Releases](../../releases)**. Galbynn menerapkan
 
 ## 📜 Riwayat Versi
 
-- **v1.20 *(Terbaru)*** — Sorotan cahaya lirik, animasi berani timbul, panel admin
+- **v1.29 *(Terbaru)***
 
 <details>
 <summary><b>Lihat riwayat pengembangan sebelumnya (v0.1 – v1.19)</b></summary>
@@ -94,6 +94,7 @@ APK resmi tersedia di halaman **[Releases](../../releases)**. Galbynn menerapkan
 
 | Versi | Sorotan Perubahan |
 | :--- | :--- |
+| **v1.20** | Sorotan cahaya lirik, animasi berani timbul, panel admin |
 | **1.19** | Pembaruan tata letak total, menu Cadangan, bilah musik hidup |
 | **1.18** | Mode putar minimalis, transisi blur, penerapan desain 60-30-10 |
 | **1.15–1.17** | Equalizer sungguhan, pratinjau cermin, penyimpanan lagu terakhir diputar |
