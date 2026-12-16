@@ -11,11 +11,11 @@ Aplikasi pemutar musik Android *native* dengan katalog YouTube Music, impor Spot
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](#%EF%B8%8F-arsitektur--teknologi)
-[![Version](https://img.shields.io/badge/Versi-v1.29-1FBDE9?style=for-the-badge)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Versi-v1.42-1FBDE9?style=for-the-badge)](../../releases/latest)
 
 <br />
 
-**[⬇️ Unduh Rilis Terbaru (v1.29)](../../releases/latest)**
+**[⬇️ Unduh Rilis Terbaru (v1.42)](../../releases/latest)**
 
 [Tentang](#-tentang) • [Fitur Utama](#-fitur-utama) • [Unduh](#-unduh--instalasi) • [Teknologi](#%EF%B8%8F-arsitektur--teknologi) • [Riwayat Versi](#-riwayat-versi)
 
@@ -58,7 +58,7 @@ Aplikasi pemutar musik Android *native* dengan katalog YouTube Music, impor Spot
 ## ⬇️ Unduh & Instalasi
 
 > [!TIP]
-> **Rilis Terbaru: v1.20** — Pembaruan sorotan cahaya lirik, animasi berani timbul, dan panel admin.
+> **Rilis Terbaru: v1.42** — Pembaruan sorotan cahaya lirik, animasi berani timbul.
 
 APK resmi tersedia di halaman **[Releases](../../releases)**. Galbynn menerapkan sistem rilis tunggal—setiap rilis baru akan menggantikan versi lama sehingga yang tersedia selalu **versi terbaru saja**.
 
@@ -82,7 +82,7 @@ APK resmi tersedia di halaman **[Releases](../../releases)**. Galbynn menerapkan
 
 ## 📜 Riwayat Versi
 
-- **v1.29 *(Terbaru)***
+- **v1.42 *(Terbaru)***
 
 <details>
 <summary><b>Lihat riwayat pengembangan sebelumnya (v0.1 – v1.19)</b></summary>
@@ -93,6 +93,7 @@ APK resmi tersedia di halaman **[Releases](../../releases)**. Galbynn menerapkan
 
 | Versi | Sorotan Perubahan |
 | :--- | :--- |
+| **v1.42** | Big Update |
 | **v1.20** | Sorotan cahaya lirik, animasi berani timbul, panel admin |
 | **1.19** | Pembaruan tata letak total, menu Cadangan, bilah musik hidup |
 | **1.18** | Mode putar minimalis, transisi blur, penerapan desain 60-30-10 |
