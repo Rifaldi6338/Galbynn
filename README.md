@@ -11,11 +11,11 @@ Aplikasi pemutar musik Android *native* dengan katalog YouTube Music, impor Spot
 
 [![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](../../releases/latest)
 [![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](#%EF%B8%8F-arsitektur--teknologi)
-[![Version](https://img.shields.io/badge/Versi-v1.8.2-1FBDE9?style=for-the-badge)](../../releases/latest)
+[![Version](https://img.shields.io/badge/Versi-v2.0.0-1FBDE9?style=for-the-badge)](../../releases/latest)
 
 <br />
 
-**[⬇️ Unduh Rilis Terbaru (v1.8.2)](../../releases/latest)**
+**[⬇️ Unduh Rilis Terbaru (v2.0.0)](../../releases/latest)**
 
 [Tentang](#-tentang) • [Fitur Utama](#-fitur-utama) • [Unduh](#-unduh--instalasi) • [Teknologi](#%EF%B8%8F-arsitektur--teknologi) • [Riwayat Versi](#-riwayat-versi)
 
